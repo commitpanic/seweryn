@@ -2,7 +2,9 @@
 
 Gry przeglądarkowe, które wymyślił Seweryn. Kod powstał razem z Claude (AI).
 
-Nic nie trzeba instalować: otwórz plik `index.html` w przeglądarce i wybierz grę.
+Zagraj online: **https://seweryn.kubabuba.pl/**
+
+Nic nie trzeba instalować: możesz też otworzyć plik `index.html` w przeglądarce i wybrać grę.
 
 ## 🎹 Spadające nuty
 
