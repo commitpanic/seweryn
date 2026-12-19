@@ -105,11 +105,26 @@ header p {
 }
 
 .graj {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
   padding: 8px 18px;
   border-radius: 999px;
   background: var(--kolor);
   color: #16143a;
   font-weight: 800;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+/* trójkąt „play” – narysowany, więc zawsze równo obok napisu */
+.graj::after {
+  content: "";
+  width: 11px;
+  height: 13px;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
 }
 
 footer {
